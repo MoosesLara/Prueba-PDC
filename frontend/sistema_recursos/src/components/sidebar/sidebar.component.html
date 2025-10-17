@@ -1,0 +1,22 @@
+<aside class="relative bg-primary-800 text-white h-screen w-64 hidden sm:block shadow-xl">
+  <div class="p-6">
+    <a routerLink="/dashboard" class="text-white text-3xl font-semibold uppercase hover:text-gray-300">
+      <svg class="inline-block w-8 h-8 -mt-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m-7.5-2.962a3.75 3.75 0 0 1-4.29-4.29m5.844 4.29a3.75 3.75 0 0 1-4.29-4.29M3 13.5a3 3 0 1 1 6 0v6a3 3 0 0 1-6 0v-6Zm18 0a3 3 0 1 1 6 0v6a3 3 0 0 1-6 0v-6Z" /></svg>
+      HR PDC
+    </a>
+  </div>
+  <nav class="text-white text-base font-semibold pt-3">
+    <a routerLink="/dashboard" routerLinkActive="bg-primary-700" [routerLinkActiveOptions]="{exact: true}" class="flex items-center text-white opacity-75 hover:opacity-100 py-4 pl-6 nav-item">
+      Dashboard
+    </a>
+    <a routerLink="/companies" routerLinkActive="bg-primary-700" class="flex items-center text-white opacity-75 hover:opacity-100 py-4 pl-6 nav-item">
+      Empresas
+    </a>
+    <a routerLink="/collaborators" routerLinkActive="bg-primary-700" class="flex items-center text-white opacity-75 hover:opacity-100 py-4 pl-6 nav-item">
+      Colaboradores
+    </a>
+    <a routerLink="/geography" routerLinkActive="bg-primary-700" class="flex items-center text-white opacity-75 hover:opacity-100 py-4 pl-6 nav-item">
+      Paises
+    </a>
+  </nav>
+</aside>

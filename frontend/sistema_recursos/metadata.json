@@ -1,0 +1,4 @@
+{
+  "name": "HR Management Pro",
+  "description": "A comprehensive application for managing company and collaborator information across different countries, designed for HR departments. It allows for full CRUD operations on companies, collaborators, and geographical locations."
+}
